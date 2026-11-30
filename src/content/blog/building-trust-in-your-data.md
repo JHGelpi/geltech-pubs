@@ -3,7 +3,7 @@ title: "Building Trust in Your Data: Why Data Contracts and Semantic Layers Matt
 description: "Data contracts keep pipelines reliable; semantic layers keep metrics consistent. Why you need both, and where Trino and Starburst fit."
 pubDate: 2025-11-30
 tags: [data-contracts, semantic-layer, trino, data-governance]
-draft: false
+draft: true
 ---
 
 In today's data-driven organizations, the challenge isn't just collecting data—it's ensuring that data is reliable, consistent, and meaningful across teams. As data architectures grow more distributed and complex, two foundational patterns are emerging as critical: **data contracts** and **semantic layers**. Together, they form the backbone of trustworthy, scalable data infrastructure.
