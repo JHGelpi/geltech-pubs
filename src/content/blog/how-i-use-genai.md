@@ -3,7 +3,7 @@ title: "The use of GenAI"
 description: "How I use GenAI."
 pubDate: 2026-11-21
 tags: [genai, ai, blog]
-draft: true
+draft: false
 ---
 
 Generative AI, AI, LLMs, are a part of day-to-day life for me and my industry.  It would be foolish (and frankly - career limiting) if I pretended that I did not use GenAI.  With that said I wanted to share what my blogs are about, their purpose, and how I use GenAI in the creation of them.
