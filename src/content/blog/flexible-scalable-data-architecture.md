@@ -1,7 +1,7 @@
 ---
 title: "My thoughts on building a flexible and scalable data architecture"
 description: "Plans change. A semantic layer lets you move, secure and optimize data without breaking the teams that depend on it."
-pubDate: 2025-11-30
+pubDate: 2026-11-22
 tags: [semantic-layer, data-architecture, trino]
 draft: false
 ---
