@@ -8,7 +8,7 @@ draft: true
 
 # The AI ROI Gap and AI-Washed Layoffs
 
-There is no doubt that Generative AI and LLMs (as someone who has been in the analytics space for the better part of two decades I think it's important to differentiate between GenAI and what the industry has understood the term AI to mean before LLMs were released) are here to stay.  I, for one, welcome our future "AI overlords" in anticipation of a life where humans are thriving (Let's ignore the well touted "existential threat" made clear, and maybe somewhat sensationalized, by companies like Anthropic).  As someone who is professionally and personally dealing with GenAI every day I can see, first hand, the great potential.  I am writing this blog (See my blog on how I use AI in my creative process) with the help of AI.  I have experienced how it has improved my overall efficiency in learning and developing.
+There is no doubt that Generative AI and LLMs (as someone who has been in the analytics space for the better part of two decades I think it's important to differentiate between GenAI and what the industry has understood the term AI to mean before LLMs were released) are here to stay.  I, for one, welcome our future "AI overlords" in anticipation of a life where humans are thriving (Let's ignore the well touted "existential threat" made clear, and maybe somewhat sensationalized, by companies like Anthropic).  As someone who is professionally and personally dealing with GenAI every day I can see, first hand, the great potential.  I am writing this blog (See [my blog](https://geltech.dev/blog/how-i-use-genai/)[0] on how I use AI in my creative process) with the help of AI.  I have experienced how it has improved my overall efficiency in learning and developing.
 
 Additionally, I have also experienced the business pressures of needing to move faster.  I have experienced my development teams wrestling with  "GenAI slop", and I have seen GenAI "apologize" for a hallucination without any regard for the consequences because....spoiler alert...There are none.
 
@@ -55,17 +55,17 @@ As we see gains through GenAI use that are proved through ROI measurements I wou
 GenAI is a fantastic and exciting tool that should be able to make humans much more productive and creative.  We have not yet been able to prove, tangibly, the positive ROI on GenAI.  The companies who succeed are those who choose to redeploy their employees to higher-order tasks.  Let GenAI be a huge part in your story of transformation and increased shareholder equity.  Don't let GenAI be the reason you are constantly riding a "balance sheet pendulum".
 
 ## Sources
-
-1. <https://www.humanresourcesonline.net/sap-considering-at-least-10-000-job-cuts-as-part-of-ai-driven-restructuring>
-2. <https://axis-intelligence.com/ai-roi-trends/>
-3. [MIT report: 95% of generative AI pilots at companies are failing (Fortune via Yahoo Finance)](https://finance.yahoo.com/news/mit-report-95-generative-ai-105412686.html)
-4. [MIT Report Finds Most AI Business Investments Fail (Virtualization Review)](https://virtualizationreview.com/Articles/2025/08/19/MIT-Report-Finds-Most-AI-Business-Investments-Fail-Reveals-GenAI-Divide.aspx)
-5. [GenAI FOMO has spurred businesses to light nearly $40 billion on fire (The Register)](https://www.theregister.com/2025/08/18/generative_ai_zero_return_95_percent)
-6. [Why Most AI Pilots Never Take Flight (BankInfoSecurity, includes Werbach critique)](https://www.bankinfosecurity.com/most-ai-pilots-never-take-flight-a-29361)
-7. [Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027)
-8. [AI blamed for 121,401 job cuts, but the labor data isn't buying it (HR Grapevine / HCAMag)](https://www.hcamag.com/us/specialization/transformation/ai-blamed-for-121401-job-cuts-but-the-labor-data-isnt-buying-it/594129)
-9. [AI emerges as a top cause of layoffs (CBS News)](https://www.cbsnews.com/amp/news/ai-layoffs-job-cuts-challenger-report-april-2026/)
-10. [Forrester: AI-Led Job Disruption Will Escalate, While Fears Of A Job Apocalypse Are Overstated](https://www.forrester.com/press-newsroom/forrester-impact-ai-jobs-forecast)
-11. [Forrester Predictions 2026: Future of Work](https://www.forrester.com/blogs/future-of-work-predictions-2026-whats-coming-for-work-and-the-workforce)
-12. [Klarna backtracks AI customer service plans (eMarketer)](https://www.emarketer.com/content/klarna-backtracks-ai-customer-service-plans)
-13. [After AI offensive: Klarna focuses more on human customer service again (heise)](https://heise.de/-10379419)
+0. https://geltech.dev/blog/how-i-use-genai/
+1. https://www.humanresourcesonline.net/sap-considering-at-least-10-000-job-cuts-as-part-of-ai-driven-restructuring
+2. https://axis-intelligence.com/ai-roi-trends/
+3. https://finance.yahoo.com/news/mit-report-95-generative-ai-105412686.html
+4. https://virtualizationreview.com/Articles/2025/08/19/MIT-Report-Finds-Most-AI-Business-Investments-Fail-Reveals-GenAI-Divide.aspx
+5. https://www.theregister.com/2025/08/18/generative_ai_zero_return_95_percent
+6. https://www.bankinfosecurity.com/most-ai-pilots-never-take-flight-a-29361
+7. https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027
+8. https://www.hcamag.com/us/specialization/transformation/ai-blamed-for-121401-job-cuts-but-the-labor-data-isnt-buying-it/594129
+9. https://www.cbsnews.com/amp/news/ai-layoffs-job-cuts-challenger-report-april-2026/
+10. https://www.forrester.com/press-newsroom/forrester-impact-ai-jobs-forecast
+11. https://www.forrester.com/blogs/future-of-work-predictions-2026-whats-coming-for-work-and-the-workforce
+12. https://www.emarketer.com/content/klarna-backtracks-ai-customer-service-plans
+13. https://heise.de/-10379419
