@@ -1,9 +1,9 @@
 ---
 title: "The AI ROI Gap and AI-Washed Layoffs"
 description: "An analysis of how I see the correlation between GenAI ROI and layoffs."
-pubDate: 2026-11-21
+pubDate: 2026-11-30
 tags: [genai, ai, strategy]
-draft: true
+draft: false
 ---
 
 # The AI ROI Gap and AI-Washed Layoffs
