@@ -24,7 +24,7 @@
     "typescript": "6.0.3"
   },
   "devDependencies": {
-    "@lhci/cli": "0.16.1",
+    "@lhci/cli": "0.17.0",
     "@types/node": "24.19.2",
     "wrangler": "4.166.0"
   }
